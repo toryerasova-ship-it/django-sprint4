@@ -150,3 +150,8 @@ media/
 
 sent_emails/
 
+
+# Собранная статика и исходная HTML-заготовка
+static/
+static-dev/
+html/
